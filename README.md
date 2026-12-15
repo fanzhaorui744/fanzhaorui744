@@ -3,9 +3,9 @@
 Undergraduate in Artificial Intelligence, Anhui University (Hefei, China).  
 [Homepage](https://fanzhaorui744.github.io) · [CV](https://fanzhaorui744.github.io/cv/) · [Email](mailto:fanzhaorui744@gmail.com)
 
-I work on computer vision, inertial localization, and medical image analysis. My research focuses on how geometric, kinematic, and physical constraints help visual foundation models generalize across sensors, scanners, and long time horizons.
+I work on computer vision, 3D scene understanding & motion modeling, self-supervised learning, and medical image analysis—integrating physical and geometric priors with vision foundation models across long-term inertial odometry, fetal MRI pretraining, and cross-domain clinical tasks.
 
-Available for an on-site Winter RA (Jan–Feb 2027, Shenzhen); prospective Fall 2028 Ph.D. applicant.
+Available for an on-site Winter RA (Jan–Feb 2027, Shenzhen; available for extended on-site research in 2027 if mutually agreed); prospective Fall 2028 Ph.D. applicant.
 
 ---
 
