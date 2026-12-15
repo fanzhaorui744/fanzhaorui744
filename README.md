@@ -5,7 +5,7 @@ Undergraduate in Artificial Intelligence, Anhui University (Hefei, China).
 
 I work on computer vision, 3D scene understanding & motion modeling, self-supervised learning, and medical image analysis—integrating physical and geometric priors with vision foundation models across long-term inertial odometry, self-supervised medical representation learning, and cross-domain clinical tasks.
 
-Available for an on-site Winter RA (Jan–Feb 2027, Shenzhen; available for extended on-site research in 2027 if mutually agreed); prospective Fall 2028 Ph.D. applicant.
+Available for an on-site Winter RA (Jan–Feb 2027, Shenzhen; local resident near campus, open to extended on-site research in 2027 if mutually agreed).
 
 ---
 
