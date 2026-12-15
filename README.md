@@ -3,9 +3,9 @@
 Undergraduate in Artificial Intelligence, Anhui University (Hefei, China).  
 [Homepage](https://fanzhaorui744.github.io) · [CV](https://fanzhaorui744.github.io/cv/) · [Email](mailto:fanzhaorui744@gmail.com)
 
-I work on computer vision, 3D scene understanding & motion modeling, self-supervised learning, and medical image analysis—integrating physical and geometric priors with vision foundation models across long-term inertial odometry, self-supervised medical representation learning, and cross-domain clinical tasks.
+I work on computer vision, 3D scene understanding, motion modeling and world models, self-supervised learning, and medical image analysis. My projects focus on combining physical and geometric priors with vision foundation models across long-term inertial odometry and medical imaging.
 
-Available for an on-site Winter RA (Jan–Feb 2027, Shenzhen; open to extended on-site research in 2027 if mutually agreed).
+Available for an on-site Winter Research Visit (Jan–Feb 2027, Shenzhen; open to continued on-site learning and research in 2027 if mutually agreed).
 
 ---
 
